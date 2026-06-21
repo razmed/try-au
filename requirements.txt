@@ -1,0 +1,20 @@
+# ==============================
+# Requirements - Portail Document SNTP
+# Version corrigée et complète
+# ==============================
+
+# Interface graphique
+customtkinter>=5.2.0
+tkinterdnd2>=0.3.0
+
+# Traitement des images (background, logo, pages PDF)
+Pillow>=10.0.0
+
+# Lecteur PDF (OBLIGATOIRE - manquait dans la version précédente)
+PyMuPDF>=1.23.0
+
+# Sécurité - hachage des mots de passe
+bcrypt>=4.0.0
+
+# Chiffrement des données sensibles
+cryptography>=41.0.0
